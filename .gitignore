@@ -1,0 +1,19 @@
+# Gizli kalması gerekenler
+*.log
+*.key
+*.pem
+
+# Geçici dosyalar
+__pycache__/
+*.pyc
+*.tmp
+
+# Medya dosyaları (ekran görüntüleri vs)
+*.jpg
+*.png
+*.avi
+*.wav
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
